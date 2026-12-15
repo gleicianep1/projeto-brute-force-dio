@@ -8,12 +8,17 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 ---
 
 ## 🖥️ Ambiente de Laboratório
-- **Virtualizador:** VirtualBox
-- **Rede:** Host-Only (rede interna isolada)
-- **Máquina Atacante:** Kali Linux
-- **Máquina Alvo:** Metasploitable 2 / DVWA
 
-*(Opcional: adicione aqui um print da sua configuração de rede ou das VMs)*
+- **Virtualizador:** VirtualBox
+- **Tipo de Rede:** Host-Only (rede interna isolada)
+- **Sub-rede:** `[ex: 192.168.56.0/24]`
+
+| Máquina (VM) | Função | Sistema Operacional | Endereço IP | Observações |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kali Linux** | Máquina Atacante | Kali Linux | `[ex: 192.168.56.102]` | Ferramenta Medusa instalada |
+| **Metasploitable 2** | Máquina Alvo | Ubuntu (vulnerável) | `[ex: 192.168.56.101]` | Serviços FTP, SMB e DVWA |
+
+*(Opcional: adicione aqui um print da configuração de rede ou do `ifconfig`/`ip a`)*
 `![Configuração do Ambiente](images/ambiente.png)`
 
 ---
