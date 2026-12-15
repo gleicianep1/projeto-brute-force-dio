@@ -11,7 +11,7 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 - **Virtualizador:** VirtualBox
 - **Tipo de Rede:** Host-Only (rede interna isolada)
-- **Sub-rede:** `[ex: 192.168.56.0/24]`
+- **Rede:** `[ex: 192.168.56.0/24]`
 
 | Máquina (VM) | Função | Sistema Operacional | Endereço IP | Observações |
 | :--- | :--- | :--- | :--- | :--- |
