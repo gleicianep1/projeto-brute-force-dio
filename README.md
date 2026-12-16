@@ -332,6 +332,29 @@ Listar compartilhamentos SMB com as credenciais encontradas (`Acesso smb bem suc
 ```bash
 smbclient -L //192.168.56.101 -U msfadmin
 ```
+Saída do comando:
+```bash
+┌──(gleiciane㉿Kali)-[~]
+└─$ smbclient -L //192.168.56.101 -U msfadmin
+Password for [WORKGROUP\msfadmin]:
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	print$          Disk      Printer Drivers
+	tmp             Disk      oh noes!
+	opt             Disk      
+	IPC$            IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+	ADMIN$          IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+	msfadmin        Disk      Home Directories
+Reconnecting with SMB1 for workgroup listing.
+
+	Server               Comment
+	------               -------
+
+	Workgroup            Master
+	---------            -------
+	WORKGROUP            METASPLOITABLE
+```
 
 ---
 
