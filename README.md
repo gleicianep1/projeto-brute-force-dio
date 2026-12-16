@@ -21,6 +21,19 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 *(Opcional: adicione aqui um print da configuração de rede ou do `ifconfig`/`ip a`)*
 `![Configuração do Ambiente](images/ambiente.png)`
 
+---
+
+- Visualizando o IP das VMs
+
+Kali linux (atacante)
+```bash
+ip a
+```
+
+Metasploitable 2 (alvo)
+```bash
+ip a
+```
 
 Testar conectividade com o alvo (`ping.PNG`):
 ```bash
