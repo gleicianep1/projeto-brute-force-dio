@@ -145,6 +145,7 @@ smbclient -L //192.168.56.101 -U msfadmin
 - Desativar serviços ou portas que não estejam em uso.
 - Restringir permissões de usuários e limitar o acesso por IP.
 - Segmentar a rede.
+- Alertas de monitoramento.
 - Desativar o FTP comum e migrar para o SFTP (que roda sobre SSH) ou FTPS (FTP com criptografia TLS/SSL).
 
 ---
