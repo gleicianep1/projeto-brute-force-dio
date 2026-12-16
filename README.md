@@ -80,7 +80,7 @@ ftp 192.168.56.101
 
 **O que é:** O DVWA (*Damn Vulnerable Web Application*) é uma aplicação web em PHP/MySQL feita com o objetivo de testar vulnerabilidades. A autenticação em formulários web funciona enviando os dados (usuário e senha) via requisição HTTP `POST` para o servidor validar.
 
-**O que foi observado:** Para esse ataque, reutilizei wordlists anteriormente criadas para o ataque de força bruta no FTP. Escolhi a ferramenta **Hydra** para automatizar as tentativas de login no formulário do DVWA, testando automaticamente várias combinações de usuários e senhas até encontrar uma válida (`admin` / `password`).
+**O que foi observado:** Para esse ataque, reutilizei wordlists anteriormente criadas para o ataque de força bruta no FTP. Escolhi a ferramenta **Hydra** para automatizar as tentativas de login no formulário do DVWA, testando automaticamente várias combinações de usuários e senhas até encontrar uma válida (`admin` / `password`). Por fim, obtive sucesso em validar meu acesso no formulário com as credenciais encontradas.
 
 **Evidência:**  
 ![Teste DVWA](images/dvwa.png)
@@ -95,6 +95,10 @@ Automação de tentativas de login em formulário web (DVWA) com Hydra
 ```bash
 hydra -L usuários.txt -P senhas.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:Login failed"
 ```
+
+Autenticando no formulário
+
+
 
 ---
 
@@ -134,13 +138,13 @@ smbclient -L //192.168.56.101 -U msfadmin
 
 ---
 
-## 🛡️ Medidas de Mitigação e Prevenção
+## 🛡️ Medidas de Mitigação e Prevenção à Ataques de Força Bruta
 - Aplicar políticas de senhas fortes.
 - Limitação de tentativas de login (*rate limiting*) e bloqueio temporário de conta.
 - Autenticação multifator (MFA).
 - Desativar serviços ou portas que não estejam em uso.
-- Restrinja permissões de usuários e limite o acesso por IP.
-- Desative o FTP comum e migre para SFTP (que roda sobre SSH) ou FTPS (FTP com criptografia TLS/SSL).
+- Restringir permissões de usuários e limitar o acesso por IP.
+- Desativar o FTP comum e migrar para o SFTP (que roda sobre SSH) ou FTPS (FTP com criptografia TLS/SSL).
 
 ---
 
