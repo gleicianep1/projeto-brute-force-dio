@@ -24,6 +24,10 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 Kali linux (atacante)
 ```bash
+ip a
+```
+Saída do comando:
+```bash
 ┌──(gleiciane㉿Kali)-[~]
 └─$ ip a
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
@@ -38,15 +42,43 @@ Kali linux (atacante)
        valid_lft 457sec preferred_lft 457sec
     inet6 fe80::a00:27ff:feae:88ff/64 scope link noprefixroute 
        valid_lft forever preferred_lft forever
+```
 
 Metasploitable 2 (alvo)
 ```bash
 ip a
 ```
+Saída do comando:
+```bash
+msfadmin@metasploitable:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 16436 qdisc noqueue 
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 08:00:27:76:b5:8a brd ff:ff:ff:ff:ff:ff
+    inet 192.168.56.101/24 brd 192.168.56.255 scope global eth0
+    inet6 fe80::a00:27ff:fe76:b58a/64 scope link 
+       valid_lft forever preferred_lft forever
+```
 
-Testar conectividade com o alvo (`ping.PNG`):
+Testar conectividade com o alvo
 ```bash
 ping -c 3 192.168.56.101
+```
+Saída do comando:
+```bash
+┌──(gleiciane㉿Kali)-[~]
+└─$ ping -c 3 192.168.56.101
+PING 192.168.56.101 (192.168.56.101) 56(84) bytes of data.
+64 bytes from 192.168.56.101: icmp_seq=1 ttl=64 time=0.630 ms
+64 bytes from 192.168.56.101: icmp_seq=2 ttl=64 time=0.664 ms
+64 bytes from 192.168.56.101: icmp_seq=3 ttl=64 time=0.561 ms
+
+--- 192.168.56.101 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2037ms
+rtt min/avg/max/mdev = 0.561/0.618/0.664/0.042 ms
 ```
 
 ---
@@ -65,11 +97,39 @@ Verificando portas abertas e versões dos serviços
 ```bash
 nmap -sV -p 21,22,80,139,445 192.168.56.101
 ```
+Saída do comando:
+```bash
+┌──(gleiciane㉿Kali)-[~]
+└─$ nmap -sV -p 21,22,80,139,445 192.168.56.101
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-15 02:01 -0300
+Nmap scan report for 192.168.56.101
+Host is up (0.00040s latency).
+
+PORT    STATE SERVICE     VERSION
+21/tcp  open  ftp         vsftpd 2.3.4
+22/tcp  open  ssh         OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)
+80/tcp  open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+MAC Address: 08:00:27:76:B5:8A (Oracle VirtualBox virtual NIC)
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 12.13 seconds
+```
 
 Criando wordlists para FTP
 ```bash
 echo -e "admin\nmsfadmin\nmaria\njoao\nroot" > usuários.txt
 echo -e "123456\npassword\nmsfadmin\nadmin" > senhas.txt
+```
+Saída do comando:
+```bash
+┌──(gleiciane㉿Kali)-[~]
+└─$ echo -e "admin\nmsfadmin\nmaria\njoao\nroot" > usuários.txt
+
+┌──(gleiciane㉿Kali)-[~]
+└─$ echo -e "123456\npassword\nmsfadmin\nadmin" > senhas.txt
 ```
 
 Ataque de força bruta no FTP com Medusa
@@ -133,10 +193,19 @@ Visualizar arquivo de enumeração (`Visualizando arquivo criado com a saída da
 less enum_users.txt
 ```
 
-Criar wordlists para SMB (`Criando wordlists smb.PNG`):
+Criando wordlists para SMB
+
 ```bash
 echo -e "user\nroot\nbackup\nmsfadmin\ngames\nsshd\nsyslog" > smb_usuários.txt
 echo -e "123456\npassword\nadmin\nWelcome123\nmsfadmin" > smb_senhas.txt
+```
+Saída do comando:
+```bash
+┌──(gleiciane㉿Kali)-[~]
+└─$ echo -e "user\nroot\nbackup\nmsfadmin\ngames\nsshd\nsyslog" > smb_usuários.txt
+
+┌──(gleiciane㉿Kali)-[~]
+└─$ echo -e "123456\npassword\nadmin\nWelcome123\nmsfadmin" > smb_senhas.txt
 ```
 
 Ataque de força bruta no SMB com Medusa (`encontrando senhas smb.PNG`):
