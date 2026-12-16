@@ -22,7 +22,7 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 - Visualizando o IP das VMs
 
-Kali linux (atacante)
+☑️ Kali linux (atacante)
 ```bash
 ip a
 ```
@@ -44,7 +44,7 @@ Saída do comando:
        valid_lft forever preferred_lft forever
 ```
 
-Metasploitable 2 (alvo)
+☑️ Metasploitable 2 (alvo)
 ```bash
 ip a
 ```
@@ -63,7 +63,7 @@ msfadmin@metasploitable:~$ ip a
        valid_lft forever preferred_lft forever
 ```
 
-Testar conectividade com o alvo
+☑️ Testando a conectividade com o alvo
 ```bash
 ping -c 3 192.168.56.101
 ```
