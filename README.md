@@ -20,7 +20,8 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 ---
 
-- Visualizando o IP das VMs
+
+`Visualizando o IP das VMs`
 
 ☑️ Kali linux (atacante)
 ```bash
@@ -173,8 +174,6 @@ ftp>
 
 **Evidência:** 
 
-
-<img width="787" height="791" alt="Formulário DVWA" src="https://github.com/user-attachments/assets/2ff9d4fa-2a2d-4ef2-8128-1e96e62519d7" />
 
 
 ✅ Wordlists usadas
