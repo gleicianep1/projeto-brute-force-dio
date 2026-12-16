@@ -93,7 +93,7 @@ rtt min/avg/max/mdev = 0.561/0.618/0.664/0.042 ms
 
 **Evidência:**  
 
-Verificando portas abertas e versões dos serviços
+✅ Verificando portas abertas e versões dos serviços
 ```bash
 nmap -sV -p 21,22,80,139,445 192.168.56.101
 ```
