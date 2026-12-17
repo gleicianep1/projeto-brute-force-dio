@@ -119,7 +119,7 @@ Service detection performed. Please report any incorrect results at https://nmap
 Nmap done: 1 IP address (1 host up) scanned in 12.13 seconds
 ```
 
-✅ Criando wordlists para FTP
+✅ Criando wordlists
 ```bash
 echo -e "admin\nmsfadmin\nmaria\njoao\nroot" > usuários.txt
 echo -e "123456\npassword\nmsfadmin\nadmin" > senhas.txt
