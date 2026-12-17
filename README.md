@@ -9,7 +9,7 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 ## 🖥️ Ambiente de Laboratório
 
-- **Virtualizador:** VirtualBox
+- **Hypervisor (tipo 2):** VirtualBox
 - **Tipo de Rede:** Host-Only (rede interna isolada)
 - **Rede:** `192.168.56.0/24`
 
