@@ -94,7 +94,7 @@ rtt min/avg/max/mdev = 0.561/0.618/0.664/0.042 ms
 
 **Evidência:**  
 
-✅ Verificando portas abertas e versões dos serviços
+✅ Verificando portas abertas e versões dos serviços:
 ```bash
 nmap -sV -p 21,22,80,139,445 192.168.56.101
 ```
@@ -119,7 +119,7 @@ Service detection performed. Please report any incorrect results at https://nmap
 Nmap done: 1 IP address (1 host up) scanned in 12.13 seconds
 ```
 
-✅ Criando wordlists
+✅ Criando wordlists:
 ```bash
 echo -e "admin\nmsfadmin\nmaria\njoao\nroot" > usuários.txt
 echo -e "123456\npassword\nmsfadmin\nadmin" > senhas.txt
@@ -171,6 +171,8 @@ ftp>
 **O que é:** O DVWA (*Damn Vulnerable Web Application*) é uma aplicação web em PHP/MySQL feita com o objetivo de testar vulnerabilidades. A autenticação em formulários web funciona enviando os dados (usuário e senha) via requisição HTTP `POST` para o servidor validar.
 
 **O que foi observado:** Para este teste, reutilizei wordlists anteriormente criadas para o ataque de força bruta no FTP. Escolhi a ferramenta **Hydra** para automatizar as tentativas de login no formulário do DVWA, testando automaticamente várias combinações de usuários e senhas até encontrar uma válida (`admin` / `password`). Por fim, obtive sucesso em validar meu acesso no formulário com as credenciais encontradas.
+
+`(Obs: Após obter falsos positivos com o uso da ferramenta Medusa decidi substituí-la pela ferramenta Hydra que se mostrou ser mais efetiva nesse teste)`
 
 **Evidência:** 
 
