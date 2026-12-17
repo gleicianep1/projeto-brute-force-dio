@@ -302,7 +302,7 @@ ESC[34m ======================================( ESC[0mESC[32mShare Enumeration o
 ```
 
 ✅ Criando wordlists com base nos usuários encontrados:
-```bash:
+```bash
 echo -e "user\nroot\nbackup\nmsfadmin\ngames\nsshd\nsyslog" > smb_usuários.txt
 echo -e "123456\npassword\nadmin\nWelcome123\nmsfadmin" > smb_senhas.txt
 ```
