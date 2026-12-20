@@ -370,7 +370,7 @@ Reconnecting with SMB1 for workgroup listing.
 - Segmentar a rede.
 - Alertas de monitoramento.
 - Desativar o FTP comum e migrar para o SFTP (que roda sobre SSH) ou FTPS (FTP com criptografia TLS/SSL).
-
+ 
 ---
 
 ## 📚 Aprendizados e Referências
