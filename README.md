@@ -368,6 +368,7 @@ Reconnecting with SMB1 for workgroup listing.
 - Desativar serviços ou portas que não estejam em uso.
 - Restringir permissões de usuários e limitar o acesso por IP.
 - Segmentar a rede.
+- Atualização dos serviços e sistemas operacionais.
 - Alertas de monitoramento.
 - Desativar o FTP comum e migrar para o SFTP (que roda sobre SSH) ou FTPS (FTP com criptografia TLS/SSL).
  
