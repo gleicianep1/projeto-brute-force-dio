@@ -92,7 +92,7 @@ rtt min/avg/max/mdev = 0.561/0.618/0.664/0.042 ms
 
 **O que é:** O FTP (*File Transfer Protocol*) é um protocolo de transferência de arquivos que não possui criptografia. O uso de senhas fracas em conjunto com o FTP é uma combinação muito vulnerável a ataques de força bruta e dicionário.
 
-**O que foi observado:** Para este teste, primeiro verifiquei portas abertas e as versões dos serviços . Em seguida, criei wordlists de usuários e senhas. Para o ataque, usei a ferramenta **Medusa** e, após um teste bem-sucedido, encontrei as credenciais (`msfadmin` / `msfadmin`). Depois disso, fiz a conexão FTP, validando assim meu acesso.
+**O que foi observado:** Para este teste, primeiro verifiquei portas abertas e as versões dos serviços. Em seguida, criei wordlists de usuários e senhas. Para o ataque, usei a ferramenta **Medusa** e, após um teste bem-sucedido, encontrei as credenciais (`msfadmin` / `msfadmin`). Depois disso, fiz a conexão FTP, validando assim meu acesso.
 
 **Evidência:**  
 
@@ -135,7 +135,7 @@ Saída do comando:
 └─$ echo -e "123456\npassword\nmsfadmin\nadmin" > senhas.txt
 ```
 
-✅ Ataque de força bruta no FTP com Medusa:
+✅ Ataque no FTP com Medusa:
 ```bash
 medusa -h 192.168.56.101 -U usuários.txt -P senhas.txt -M ftp -t 10
 ```
@@ -212,7 +212,7 @@ Hydra ([https://github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser
 
 **O que é:** O SMB (*Server Message Block*)é um protocolo utilizado para compartilhamento de arquivos, pastas, impressoras e outros recursos através da rede. Quando apresenta configurações inadequadas, senhas fracas ou permissões excessivas, pode expor recursos e facilitar tentativas de acesso não autorizado.
 
-**O que foi observado:** Para este teste, fiz uma enumeração de usuários e criei um arquivo para salvar a saída com a lista de usuários encontrados. Em seguida, visualizei o arquivo com os nomes de usuários e criei uma wordlist com alguns dos nomes descobertos na enumeração e outra wordlist com senhas publicamente conhecidas como fracas e padrão. Usei o **Medusa** como ferramenta para o ataque e obtive um resultado bem-sucedido, encontrando a combinação (`msfadmin` / `msfadmin`). Por último, validei o meu acesso.
+**O que foi observado:** Para este teste, fiz uma enumeração de usuários e criei um arquivo para salvar a saída com a lista de usuários encontrados. Em seguida, visualizei o arquivo com os nomes de usuários e criei uma wordlist com alguns dos nomes descobertos na enumeração e outra wordlist com senhas publicamente conhecidas como fracas e padrão. Usei o **Medusa** como ferramenta para o ataque e obtive um resultado bem-sucedido, encontrando a combinação (`msfadmin` / `msfadmin`). Por último, validei o meu acesso. O cenário permitiu observar como informações expostas pelo serviço podem auxiliar na identificação de contas e possíveis riscos relacionados à autenticação.
 
 **Evidência:**
 
@@ -317,7 +317,7 @@ Saída do comando:
 └─$ echo -e "123456\npassword\nadmin\nWelcome123\nmsfadmin" > smb_senhas.txt
 ```
 
-✅ Ataque de força bruta no SMB com Medusa:[observar título]
+✅ Ataque no SMB com Medusa:
 ```bash
 medusa -h 192.168.56.101 -U smb_usuários.txt -P smb_senhas.txt -M smbnt -t 2 -T 50
 ```
