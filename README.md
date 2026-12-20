@@ -214,6 +214,8 @@ Hydra ([https://github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser
 
 **O que foi observado:** Para este teste, fiz uma enumeração de usuários e criei um arquivo para salvar a saída com a lista de usuários encontrados. Em seguida, visualizei o arquivo com os nomes de usuários e criei uma wordlist com alguns dos nomes descobertos na enumeração e outra wordlist com senhas publicamente conhecidas como fracas e padrão. Usei o **Medusa** como ferramenta para o ataque e obtive um resultado bem-sucedido, encontrando a combinação (`msfadmin` / `msfadmin`). Por último, validei o meu acesso. O cenário permitiu observar como informações expostas pelo serviço podem auxiliar na identificação de contas e possíveis riscos relacionados à autenticação.
 
+*> A enumeração permite identificar informações sobre usuários, grupos e compartilhamentos disponíveis no serviço SMB.
+
 **Evidência:**
 
 ✅ Enumeração de usuários e salvando saída em arquivo .txt:
