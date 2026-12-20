@@ -90,7 +90,7 @@ rtt min/avg/max/mdev = 0.561/0.618/0.664/0.042 ms
 
 **O que é:** O FTP (*File Transfer Protocol*) é um protocolo de transferência de arquivos que não possui criptografia. O uso de senhas fracas em conjunto com o FTP é uma combinação muito vulnerável a ataques de força bruta e dicionário.
 
-**O que foi observado:** Para este teste, primeiro verifiquei portas abertas e as versões dos serviços para ver quais estavam vulneráveis. Em seguida, criei wordlists de usuários e senhas. Para o ataque, usei a ferramenta **Medusa** e, após um teste bem-sucedido, encontrei as credenciais (`msfadmin` / `msfadmin`). Depois disso, fiz a conexão FTP, validando assim meu acesso.
+**O que foi observado:** Para este teste, primeiro verifiquei portas abertas e as versões dos serviços . Em seguida, criei wordlists de usuários e senhas. Para o ataque, usei a ferramenta **Medusa** e, após um teste bem-sucedido, encontrei as credenciais (`msfadmin` / `msfadmin`). Depois disso, fiz a conexão FTP, validando assim meu acesso.
 
 **Evidência:**  
 
@@ -172,7 +172,7 @@ ftp>
 
 **O que foi observado:** Para este teste, reutilizei wordlists anteriormente criadas para o ataque de força bruta no FTP. Escolhi a ferramenta **Hydra** para automatizar as tentativas de login no formulário do DVWA, testando automaticamente várias combinações de usuários e senhas até encontrar uma válida (`admin` / `password`). Por fim, obtive sucesso em validar meu acesso no formulário com as credenciais encontradas.
 
-> *(Obs: Após obter falsos positivos com o uso da ferramenta Medusa, decidi substituí-la pela ferramenta Hydra que se mostrou ser mais efetiva nesse teste)*
+> *(Obs: Após obter falsos positivos com o uso da ferramenta Medusa, decidi substituí-la pela ferramenta Hydra)*
 
 **Evidência:** 
 
