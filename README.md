@@ -174,7 +174,7 @@ ftp>
 
 **O que foi observado:** Para este teste, reutilizei wordlists anteriormente criadas para o ataque de força bruta no FTP. Escolhi a ferramenta **Hydra** para automatizar as tentativas de login no formulário do DVWA, testando automaticamente várias combinações de usuários e senhas até encontrar uma válida (`admin` / `password`). Por fim, obtive sucesso em validar meu acesso no formulário com as credenciais encontradas.
 
-> *(Obs: Após obter falsos positivos com o uso da ferramenta Medusa, decidi substituí-la pela ferramenta Hydra)*
+> *(Obs: Após observar resultados inconsistentes com o uso da ferramenta Medusa, optei por substituí-la pela ferramenta Hydra)*
 
 **Evidência:** 
 
