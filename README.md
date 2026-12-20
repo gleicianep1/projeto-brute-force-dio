@@ -371,9 +371,7 @@ Reconnecting with SMB1 for workgroup listing.
  
 ---
 
-## 📚 Aprendizados e Referências
-- *(Liste aqui o que você aprendeu de mais importante neste desafio)*
+## 📚 Referências
 - [Bootcamp Santander Cibersegurança: do Zero à Prática (DIO)](https://web.dio.me/track/bootcamp-santander-ciberseguranca-do-zero-a-pratica)
-- [Documentação do Kali Linux](https://www.kali.org/)
-- [DVWA](http://www.dvwa.co.uk/)
+
 
