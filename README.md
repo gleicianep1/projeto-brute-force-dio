@@ -20,10 +20,12 @@ Documentar os estudos e testes realizados em ambiente controlado sobre ataques d
 
 ---
 
+> Obs: Metasploitable 2 é uma máquina intencionalmente vulnerável, utilizada para fins educacionais.
+
 
 `Visualizando o IP das VMs:`
 
-☑️ Kali linux (atacante)
+☑️ Kali Linux (atacante)
 ```bash
 ip a
 ```
