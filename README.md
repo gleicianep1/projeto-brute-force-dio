@@ -203,7 +203,6 @@ Hydra ([https://github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser
 ```
 ✅ Autenticação no formulário com as credenciais encontradas:
 
-<img width="799" height="804" alt="Acesso DVWA bem sucedido" src="https://github.com/user-attachments/assets/2216e9b9-66eb-4458-b84b-5544622212a4" />
 
 
 ---
